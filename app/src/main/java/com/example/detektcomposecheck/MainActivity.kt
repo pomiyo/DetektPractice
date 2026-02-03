@@ -27,6 +27,11 @@ class MainActivity : ComponentActivity() {
                 }
             }
         }
+
+        val foo = {}
+        val a = 1
+        foo()
+        val b = 2
     }
 }
 

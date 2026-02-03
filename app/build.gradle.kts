@@ -44,6 +44,7 @@ android {
     detekt {
         config.setFrom(file("../config/detekt/detekt.yml"))
         buildUponDefaultConfig = true
+        baseline = file("../config/detekt/detekt-baseline.xml")
     }
 }
 
@@ -63,4 +64,6 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
+
+    detektPlugins(project(":rules"))
 }

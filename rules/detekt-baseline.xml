@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>EmptyClassBlock:MyClass.kt$MyClass${ }</ID>
+    <ID>EmptyDefaultConstructor:CustomDetektRuleSetProvider.kt$CustomDetektRuleSetProvider$()</ID>
+    <ID>NewLineAtEndOfFile:CustomDetektRuleSetProvider.kt$com.example.rules.CustomDetektRuleSetProvider.kt</ID>
+    <ID>NewLineAtEndOfFile:MustMatchToDoPattern.kt$com.example.rules.MustMatchToDoPattern.kt</ID>
+    <ID>NewLineAtEndOfFile:MyClass.kt$com.example.rules.MyClass.kt</ID>
+  </CurrentIssues>
+</SmellBaseline>
